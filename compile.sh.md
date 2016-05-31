@@ -4,7 +4,7 @@ This is the compile file of the project that contains the correct way to compile
 gcc main.c $(mysql_config --cflags) -o main $(mysql_config --libs) -Wall -ltelldus-core
 ```
 ###what does what
-These parts of the code prints the needed libraries for you to use the MySQL API in C.
+These parts of the code prints the needed libraries and flags for you to use the MySQL API in C.
 
 ```sh
 $(mysql_config --cflags)
